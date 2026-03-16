@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Frontend Developer</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    <nav class="navbar navbar-expand-lg fixed-top px-4">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">Portfolio</a>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Work</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="d-flex align-items-center">
+                <button id="theme-toggle" class="btn btn-link nav-link p-0 d-flex align-items-center">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon d-none"></i>
+                    <span class="ms-2 theme-text">Light</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="vh-100 d-flex flex-column justify-content-center px-4">
+            <div class="container">
+                <div class="row align-items-end">
+                    <div class="col-lg-9">
+                        <p class="small-text mb-2 opacity-75 reveal-text">Hi, I'm Christo</p>
+                        <h1 class="display-1 fw-extra-bold reveal-text">Frontend<br>Developer</h1>
+                    </div>
+                    <div class="col-lg-3 text-lg-end mb-4 reveal-up">
+                        <p class="small-text">Specialized in React.js, UI/UX, and building high-performance web interfaces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work" class="py-10 px-4 section-reveal">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-md-4">
+                        <h2 class="section-title">Selected Work</h2>
+                    </div>
+                </div>
+                
+                <div class="row g-5">
+                    <!-- Project 1: IGRID -->
+                    <div class="col-md-6 reveal-up">
+                        <div class="project-card">
+                            <a href="igrid.html" class="text-decoration-none">
+                                <div class="project-image-wrapper mb-4">
+                                    <img src="assets/igridDashboard-DGv57Ltv.jpg" alt="IGRID Dashboard" class="project-image-img">
+                                    <div class="project-tag-wrapper">
+                                        <span class="project-tag">Energy Intelligence</span>
+                                    </div>
+                                </div>
+                                <h3 class="h4 fw-bold text-dark">IGRID</h3>
+                                <p class="text-dark">Unified platform integrating AMI, SCADA, and meter data for energy management.</p>
+                                <span class="link-underline">View Project →</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: CRM EDUCATION -->
+                    <div class="col-md-6 reveal-up" style="animation-delay: 0.2s;">
+                        <div class="project-card">
+                            <a href="crmeducation.html" class="text-decoration-none">
+                                <div class="project-image-wrapper mb-4">
+                                    <img src="assets/CRMMain-CES257uB.jpg" alt="CRM Education" class="project-image-img">
+                                    <div class="project-tag-wrapper">
+                                        <span class="project-tag">EdTech</span>
+                                    </div>
+                                </div>
+                                <h3 class="h4 fw-bold text-dark">CRM EDUCATION</h3>
+                                <p class="text-dark">Comprehensive management system for streamlining educational workflows.</p>
+                                <span class="link-underline">View Project →</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Short Projects Section -->
+        <section id="short-projects" class="py-10 px-4 section-reveal">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-md-4">
+                        <h2 class="section-title">Experiments</h2>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-4 mb-5">
+                        <div class="experiment-card">
+                            <div class="exp-img-wrapper mb-3">
+                                <img src="assets/clock_minimal-BBxBkSjD.jpg" alt="Clock" class="exp-img">
+                            </div>
+                            <h4 class="fw-bold mb-2">Minimal Clock</h4>
+                            <p class="small text-muted mb-3">Simple and clean design clock using JS and CSS.</p>
+                            <div class="d-flex gap-3">
+                                <a href="https://christo2125.github.io/clock/" target="_blank" class="small-link">Live Demo</a>
+                                <a href="https://github.com/Christo2125/clock" target="_blank" class="small-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-5">
+                        <div class="experiment-card">
+                            <div class="exp-img-wrapper mb-3">
+                                <img src="assets/Qr_Gen-B4qohe7l.jpg" alt="QR Gen" class="exp-img">
+                            </div>
+                            <h4 class="fw-bold mb-2">QR Generator</h4>
+                            <p class="small text-muted mb-3">A simple tool to generate QR codes instantly from text or URLs.</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" target="_blank" class="small-link">Live Demo</a>
+                                <a href="#" target="_blank" class="small-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-5">
+                        <div class="experiment-card">
+                            <div class="exp-img-wrapper mb-3">
+                                <img src="assets/coin_flip-C12dovd_.jpg" alt="Coin Flip" class="exp-img">
+                            </div>
+                            <h4 class="fw-bold mb-2">Coin Flip App</h4>
+                            <p class="small text-muted mb-3">Interactive probability simulator with smooth CSS animations.</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" target="_blank" class="small-link">Live Demo</a>
+                                <a href="#" target="_blank" class="small-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-5">
+                        <div class="experiment-card">
+                            <div class="exp-img-wrapper mb-3">
+                                <img src="assets/infinite_scroll-DiGd53ZY.jpg" alt="Infinite Scroll" class="exp-img">
+                            </div>
+                            <h4 class="fw-bold mb-2">Infinite Scroll</h4>
+                            <p class="small text-muted mb-3">Efficient data loading implementation using Intersection Observer API.</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" target="_blank" class="small-link">Live Demo</a>
+                                <a href="#" target="_blank" class="small-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-5">
+                        <div class="experiment-card">
+                            <div class="exp-img-wrapper mb-3">
+                                <img src="assets/e-commerce-CKaYV-5e.jpg" alt="E-commerce" class="exp-img">
+                            </div>
+                            <h4 class="fw-bold mb-2">E-commerce UI</h4>
+                            <p class="small text-muted mb-3">Responsive landing page for a modern retail experience.</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" target="_blank" class="small-link">Live Demo</a>
+                                <a href="#" target="_blank" class="small-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-5">
+                        <div class="experiment-card">
+                            <div class="exp-img-wrapper mb-3">
+                                <img src="assets/flappybird-CWPNESFb.jpg" alt="Flappy Bird" class="exp-img">
+                            </div>
+                            <h4 class="fw-bold mb-2">Flappy Bird Clone</h4>
+                            <p class="small text-muted mb-3">Canvas-based game implementation with collision detection.</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" target="_blank" class="small-link">Live Demo</a>
+                                <a href="#" target="_blank" class="small-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-10 px-4 section-reveal">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h2 class="section-title">Profile</h2>
+                    </div>
+                    <div class="col-md-8">
+                        <p class="lead fw-light">Frontend Developer with 1 year of professional experience building web interfaces. Skilled in optimizing high data flows and creating responsive, component-based applications within production environments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-10 px-4 section-reveal">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-md-4">
+                        <h2 class="section-title">Experience</h2>
+                    </div>
+                </div>
+                
+                <div class="experience-item mb-5">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <span class="text-muted small">2025 – Present</span>
+                        </div>
+                        <div class="col-md-8">
+                            <h3>Frontend Developer</h3>
+                            <p class="text-secondary mb-3">FOYER Technologies, Chennai</p>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">Developed components using React.js and Material UI.</li>
+                                <li class="mb-2">Built and optimized UI for large datasets and high data flows.</li>
+                                <li class="mb-2">Integrated REST APIs and implemented search, filters, and dialogs.</li>
+                                <li class="mb-2">Ensured cross-device responsiveness and browser compatibility.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <span class="text-muted small">2023 – 2024</span>
+                        </div>
+                        <div class="col-md-8">
+                            <h3>Media Analyst</h3>
+                            <p class="text-secondary mb-3">Ninestars Information Technology, Chennai</p>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">Validated digital content and maintained accuracy with large datasets.</li>
+                                <li class="mb-2">Collaborated with teams to meet processing targets under strict guidelines.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-10 px-4 section-reveal">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h2 class="section-title">Skills</h2>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="row">
+                            <div class="col-sm-6 mb-4">
+                                <h4 class="h6 text-uppercase fw-bold mb-3 ls-wide">Frontend</h4>
+                                <ul class="list-unstyled fw-light">
+                                    <li>React.js</li>
+                                    <li>JavaScript (ES6+)</li>
+                                    <li>HTML5 & CSS3</li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6 mb-4">
+                                <h4 class="h6 text-uppercase fw-bold mb-3 ls-wide">Libraries</h4>
+                                <ul class="list-unstyled fw-light">
+                                    <li>Material UI</li>
+                                    <li>Bootstrap</li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6 mb-4">
+                                <h4 class="h6 text-uppercase fw-bold mb-3 ls-wide">Tools</h4>
+                                <ul class="list-unstyled fw-light">
+                                    <li>Git / GitHub</li>
+                                    <li>Figma</li>
+                                    <li>Chrome DevTools</li>
+                                </ul>
+                            </div>
+                            <div class="col-sm-6 mb-4">
+                                <h4 class="h6 text-uppercase fw-bold mb-3 ls-wide">Concepts</h4>
+                                <ul class="list-unstyled fw-light">
+                                    <li>Responsive Web Design</li>
+                                    <li>API Integration</li>
+                                    <li>Data Flow Optimization</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-10 px-4 section-reveal bg-black text-white">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <h2 class="display-3 fw-bold mb-5 italic">Drop a line</h2>
+                        <p class="lead fw-light opacity-75">I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
+                        <div class="mt-5">
+                            <p class="small text-muted mb-1 text-uppercase ls-wide">Direct message</p>
+                            <a href="https://wa.me/919884708677" target="_blank" class="text-white text-decoration-none h4 fw-light link-underline">+91 9884708677</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <form id="contact-form" class="reveal-up">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label small text-muted text-uppercase">Name</label>
+                                        <input type="text" id="name" class="form-control custom-input" placeholder="enter your name" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="contact-info" class="form-label small text-muted text-uppercase">Email or Phone</label>
+                                        <input type="text" id="contact-info" class="form-control custom-input" placeholder="example@mail.com" required>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="description" class="form-label small text-muted text-uppercase">Project Description</label>
+                                        <textarea id="description" rows="4" class="form-control custom-input" placeholder="Tell me about your project..." required></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-12 mt-5">
+                                    <button type="submit" class="btn btn-outline-light btn-lg rounded-0 px-5 py-3 text-uppercase ls-wide fw-bold">Send to WhatsApp →</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 px-4 text-center">
+        <p class="small text-muted">&copy; 2026 Portfolio. Built with passion.</p>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
