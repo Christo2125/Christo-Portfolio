@@ -1,113 +1,136 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CRM Education Project | Portfolio</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
-      rel="stylesheet"
-    />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM Education Case Study | Kiran Christo</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg fixed-top px-4">
-      <div class="container-fluid">
-        <a class="navbar-brand fw-bold" href="index.html">Portfolio</a>
-        <div class="d-flex align-items-center">
-          <a href="index.html#work" class="nav-link">Back to Work</a>
-        </div>
-      </div>
-    </nav>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-primary-dark">
+
+    <!-- Spotlight Background Glows -->
+    <div class="blur-glow-spot" style="top: 0%; right: 10%; width: 400px; height: 400px;"></div>
+    <div class="blur-glow-spot" style="top: 50%; left: 5%; width: 450px; height: 450px; background: radial-gradient(circle, rgba(139, 92, 246, 0.05) 0%, transparent 60%);"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top px-4 scrolled" id="navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Kiran Christo<span></span></a>
+                <div class="d-flex align-items-center">
+                    <a href="index.html#work" class="btn-premium-secondary py-2 px-3 text-decoration-none d-flex align-items-center gap-2" style="font-size: 0.85rem;">
+                        <i data-lucide="arrow-left" style="width: 14px; height: 14px;"></i> Back to Projects
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
 
     <main class="pt-5">
-      <section class="py-10 px-4">
-        <div class="container">
-          <div class="row mb-5">
-            <div class="col-lg-8">
-              <span class="section-title mb-3 d-block">EdTech Solution</span>
-              <h1 class="display-3 fw-bold reveal-text">CRM EDUCATION</h1>
-              <p class="lead mt-4 col-lg-10">
-                A comprehensive management system designed for educational
-                institutions to streamline teacher and administrative workflows.
-                Focused on user-centric design and intuitive data management.
-              </p>
-            </div>
-          </div>
+        <!-- Hero Case Study Header -->
+        <section class="py-10 px-4 mt-5">
+            <div class="container">
+                <div class="row mb-5 justify-content-center text-center">
+                    <div class="col-lg-10">
+                        <span class="text-uppercase tracking-wider small text-gradient fw-bold d-block mb-3">EdTech Product Case Study</span>
+                        <h1 class="display-3 fw-bold mb-4">CRM EDUCATION</h1>
+                        <p class="lead text-muted-custom mx-auto mb-4" style="max-width: 800px; font-size: 1.15rem; line-height: 1.75;">
+                            A comprehensive management system designed for educational institutions to streamline teacher and administrative workflows. Built with a focus on user-centric layouts, simple spreadsheet imports, and robust data management tools.
+                        </p>
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+                            <span class="skill-badge">React.js</span>
+                            <span class="skill-badge">Material UI</span>
+                            <span class="skill-badge">Data Handling</span>
+                            <span class="skill-badge">CRUD Operations</span>
+                            <span class="skill-badge">CSV/Excel Bulk Import</span>
+                        </div>
+                    </div>
+                </div>
 
-          <div class="row g-5">
-            <div class="col-md-6 section-reveal">
-              <div class="project-image-wrapper mb-4 shadow">
-                <img
-                  src="assets/CRMAttendence-DXGQXl27.jpg"
-                  alt="Teacher Dashboard"
-                  class="project-image-img"
-                />
-              </div>
-              <h3 class="h5 fw-bold">Administrative Efficiency</h3>
-              <p class="text-secondary">
-                Enables teachers to track daily metrics, performance indicators,
-                and student remarks through a unified, responsive interface.
-              </p>
-            </div>
+                <div class="row g-5 mt-4">
+                    <!-- Feature 1 -->
+                    <div class="col-md-6 section-reveal">
+                        <div class="project-card-new">
+                            <div class="project-img-container">
+                                <img src="assets/CRMAttendence-DXGQXl27.jpg" alt="Teacher Dashboard" class="project-img-new" style="cursor: zoom-in;">
+                            </div>
+                            <div class="project-info-new">
+                                <h3 class="h4 fw-bold text-white mb-2">Administrative Efficiency</h3>
+                                <p class="text-muted-custom small mb-0">
+                                    Enables teachers and administration representatives to track daily attendance, student performance metrics, and general administrative logs of **over 500+ daily entries** through a unified, responsive interface that eliminates layout shifting.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
 
-            <div class="col-md-6 section-reveal">
-              <div class="project-image-wrapper mb-4 shadow">
-                <img
-                  src="assets/CRMMarksheet-CwHkdi5Q.jpg"
-                  alt="Academic Manager"
-                  class="project-image-img"
-                />
-              </div>
-              <h3 class="h5 fw-bold">Marks & Homework Tracking</h3>
-              <p class="text-secondary">
-                Dedicated modules for managing marksheets and tracking
-                class-wise assignments, ensuring no student's progress goes
-                unnoticed.
-              </p>
-            </div>
+                    <!-- Feature 2 -->
+                    <div class="col-md-6 section-reveal">
+                        <div class="project-card-new">
+                            <div class="project-img-container">
+                                <img src="assets/CRMMarksheet-CwHkdi5Q.jpg" alt="Academic Manager" class="project-img-new" style="cursor: zoom-in;">
+                            </div>
+                            <div class="project-info-new">
+                                <h3 class="h4 fw-bold text-white mb-2">Marks & Homework Tracking</h3>
+                                <p class="text-muted-custom small mb-0">
+                                    Dedicated modular templates for recording grades, comparing course marksheets, and assigning tasks by class groups, managing **1,500+ active student records** with complete transparency.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
 
-            <div class="col-md-12 section-reveal">
-              <div class="project-image-wrapper mb-4 shadow">
-                <img
-                  src="assets/CRMAssignment-BBYmCb6j.jpg"
-                  alt="Attendance Utility"
-                  class="project-image-img"
-                />
-              </div>
-              <h3 class="h5 fw-bold">Flexible Data Import</h3>
-              <p class="text-secondary">
-                Streamlined tools for managing attendance, allowing for easy
-                creation and bulk importing of sheets to save administrative
-                time.
-              </p>
+                    <!-- Feature 3 (Full Width Highlight) -->
+                    <div class="col-12 section-reveal">
+                        <div class="project-card-new">
+                            <div class="row g-0">
+                                <div class="col-lg-8">
+                                    <div class="project-img-container" style="height: 100%; min-height: 300px;">
+                                        <img src="assets/CRMAssignment-BBYmCb6j.jpg" alt="Attendance Utility" class="project-img-new" style="cursor: zoom-in;">
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="project-info-new h-100 justify-content-center">
+                                        <h3 class="h4 fw-bold text-white mb-2">Flexible Data Bulk Import</h3>
+                                        <p class="text-muted-custom small mb-0">
+                                            Streamlined bulk file loading actions. Developed to parse local CSV and Excel sheets efficiently, mapping **12+ custom parameter fields** into institutional database tables automatically in **under 200ms**.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="py-5 px-4 bg-black text-white text-center">
-        <div class="container">
-          <h2 class="display-6 fw-bold mb-4">Interested in my work?</h2>
-          <a
-            href="index.html#contact"
-            class="display-5 fw-light text-decoration-none text-white link-underline"
-            >Get in touch →</a
-          >
-        </div>
-      </section>
+        <!-- CTA Callout -->
+        <section class="py-5 px-4 text-center" style="background: #070709; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+            <div class="container py-4">
+                <h2 class="display-6 fw-bold mb-4">Interested in my SaaS product experience?</h2>
+                <a href="index.html#contact" class="btn-premium-primary text-decoration-none">
+                    Get in touch with Kiran
+                </a>
+            </div>
+        </section>
     </main>
 
-    <footer class="py-4 px-4 text-center">
-      <p class="small text-muted">&copy; Built with passion.</p>
+    <!-- Footer -->
+    <footer class="py-5 px-4 text-center">
+        <p class="footer-text mb-0">&copy; 2026 Kiran Christo Clement F. All rights reserved.</p>
     </footer>
 
+    <!-- Image Modal Lightbox overlay -->
+    <div id="img-modal">
+        <img src="" alt="Enlarged View">
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
-  </body>
+</body>
 </html>

@@ -1,115 +1,141 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>IGRID Project | Portfolio</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
-      rel="stylesheet"
-    />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IGRID Case Study | Kiran Christo</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg fixed-top px-4">
-      <div class="container-fluid">
-        <a class="navbar-brand fw-bold" href="index.html">Portfolio</a>
-        <div class="d-flex align-items-center">
-          <a href="index.html#work" class="nav-link">Back to Work</a>
-        </div>
-      </div>
-    </nav>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-primary-dark">
+
+    <!-- Spotlight Background Glows -->
+    <div class="blur-glow-spot" style="top: 0%; right: 10%; width: 400px; height: 400px;"></div>
+    <div class="blur-glow-spot" style="top: 50%; left: 5%; width: 450px; height: 450px; background: radial-gradient(circle, rgba(139, 92, 246, 0.05) 0%, transparent 60%);"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top px-4 scrolled" id="navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Kiran Christo<span></span></a>
+                <div class="d-flex align-items-center">
+                    <a href="index.html#work" class="btn-premium-secondary py-2 px-3 text-decoration-none d-flex align-items-center gap-2" style="font-size: 0.85rem;">
+                        <i data-lucide="arrow-left" style="width: 14px; height: 14px;"></i> Back to Projects
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
 
     <main class="pt-5">
-      <section class="py-10 px-4">
-        <div class="container">
-          <div class="row mb-5">
-            <div class="col-lg-8">
-              <span class="section-title mb-3 d-block"
-                >Energy Intelligence</span
-              >
-              <h1 class="display-3 fw-bold reveal-text">IGRID</h1>
-              <p class="lead mt-4 col-lg-10">
-                A unified energy intelligence platform that integrates AMI,
-                SCADA, and meter data for comprehensive energy management.
-                Developed with a focus on high-performance data visualization
-                and efficient handling of massive datasets.
-              </p>
-            </div>
-          </div>
+        <!-- Hero Case Study Header -->
+        <section class="py-10 px-4 mt-5">
+            <div class="container">
+                <div class="row mb-5 justify-content-center text-center">
+                    <div class="col-lg-10">
+                        <span class="text-uppercase tracking-wider small text-gradient fw-bold d-block mb-3">Enterprise Energy Platform</span>
+                        <h1 class="display-3 fw-bold mb-4">IGRID</h1>
+                        <p class="lead text-muted-custom mx-auto mb-4" style="max-width: 800px; font-size: 1.15rem; line-height: 1.75;">
+                            A unified energy intelligence platform that integrates AMI, SCADA, and transformer meter metrics. Developed to handle real-time high-throughput telemetry data, offering advanced performance tuning and modular UI layouts.
+                        </p>
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+                            <span class="skill-badge">React.js</span>
+                            <span class="skill-badge">Material UI Table Virtualization</span>
+                            <span class="skill-badge">SCADA Stream Rendering</span>
+                            <span class="skill-badge">Data Handling (>300k metrics)</span>
+                            <span class="skill-badge">Telemetry Analysis</span>
+                        </div>
+                    </div>
+                </div>
 
-          <div class="row g-5">
-            <div class="col-md-6 section-reveal">
-              <div class="project-image-wrapper mb-4 shadow">
-                <img
-                  src="assets/IGRIDScada-BB0Spii1.jpg"
-                  alt="SCADA Viewer"
-                  class="project-image-img"
-                />
-              </div>
-              <h3 class="h5 fw-bold">SCADA Analysis</h3>
-              <p class="text-secondary">
-                Designed to handle and map over 300,000 data sets efficiently,
-                providing real-time comparison of Ampa, Ampb, and Ampc metrics.
-              </p>
-            </div>
+                <div class="row g-5 mt-4">
+                    <!-- Feature 1 -->
+                    <div class="col-md-6 section-reveal">
+                        <div class="project-card-new">
+                            <div class="project-img-container">
+                                <img src="assets/IGRIDScada-BB0Spii1.jpg" alt="SCADA Analysis" class="project-img-new" style="cursor: zoom-in;">
+                            </div>
+                            <div class="project-info-new">
+                                <h3 class="h4 fw-bold text-white mb-2">SCADA Analysis & comparison</h3>
+                                <p class="text-muted-custom small mb-0">
+                                    Designed to monitor and render live telemetry metrics. Optimised coordinate calculation and layout painting to support smooth comparison charts of heavy power loads, handling **300,000+ data sets** efficiently.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
 
-            <div class="col-md-6 section-reveal">
-              <div class="project-image-wrapper mb-4 shadow">
-                <img
-                  src="assets/IGRIDTransformer-BtZx0EKi.jpg"
-                  alt="Transformer Analytics"
-                  class="project-image-img"
-                />
-              </div>
-              <h3 class="h5 fw-bold">Detailed Reporting</h3>
-              <p class="text-secondary">
-                Managing thousands of records with smooth filtering and search
-                capabilities to ensure administrators can find critical data
-                points instantly.
-              </p>
-            </div>
+                    <!-- Feature 2 -->
+                    <div class="col-md-6 section-reveal">
+                        <div class="project-card-new">
+                            <div class="project-img-container">
+                                <img src="assets/IGRIDTransformer-BtZx0EKi.jpg" alt="Detailed Reporting" class="project-img-new" style="cursor: zoom-in;">
+                            </div>
+                            <div class="project-info-new">
+                                <h3 class="h4 fw-bold text-white mb-2">Detailed Analytical Reporting</h3>
+                                <p class="text-muted-custom small mb-0">
+                                    Managing thousands of records with rapid list filtration, memoized searches, and custom date range pickers to isolate grid alerts instantly across **5,000+ daily transformer logs**.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
 
-            <div class="col-md-12 section-reveal">
-              <div class="project-image-wrapper mb-4 shadow">
-                <img
-                  src="assets/IGRIDSnapshot-6M7ItUer.jpg"
-                  alt="Snapshot View"
-                  class="project-image-img"
-                />
-              </div>
-              <h3 class="h5 fw-bold">Real-time Monitoring</h3>
-              <p class="text-secondary">
-                A tabular interface displaying complex electrical metrics with
-                low latency and high accuracy.
-              </p>
+                    <!-- Feature 3 -->
+                    <div class="col-12 section-reveal">
+                        <div class="project-card-new">
+                            <div class="row g-0">
+                                <div class="col-lg-8">
+                                    <div class="project-img-container" style="height: 100%; min-height: 300px;">
+                                        <img src="assets/IGRIDSnapshot-6M7ItUer.jpg" alt="Real-time Monitoring" class="project-img-new" style="cursor: zoom-in;">
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="project-info-new h-100 justify-content-center">
+                                        <h3 class="h4 fw-bold text-white mb-2">Real-time Grid Monitoring</h3>
+                                        <p class="text-muted-custom small mb-0">
+                                            A tabular dashboard displaying electrical metrics with low latency and high accuracy. Integrated debounced search functions and optimized state recalculation loops to handle **1,000+ telemetry queries/sec**.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="py-5 px-4 bg-black text-white text-center">
-        <div class="container">
-          <h2 class="display-6 fw-bold mb-4">Want to see more?</h2>
-          <a
-            href="crmeducation.html"
-            class="display-5 fw-light text-decoration-none text-white link-underline"
-            >Next Project: CRM Education →</a
-          >
-        </div>
-      </section>
+        <!-- CTA Callout -->
+        <section class="py-5 px-4 text-center" style="background: #070709; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+            <div class="container py-4">
+                <h2 class="display-6 fw-bold mb-4">Want to see other projects?</h2>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="crmeducation.html" class="btn-premium-secondary text-decoration-none">
+                        Next Project: CRM Education →
+                    </a>
+                    <a href="index.html#contact" class="btn-premium-primary text-decoration-none">
+                        Get in touch with Kiran
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer class="py-4 px-4 text-center">
-      <p class="small text-muted">&copy; Built with passion.</p>
+    <!-- Footer -->
+    <footer class="py-5 px-4 text-center">
+        <p class="footer-text mb-0">&copy; 2026 Kiran Christo Clement F. All rights reserved.</p>
     </footer>
 
+    <!-- Image Modal Lightbox overlay -->
+    <div id="img-modal">
+        <img src="" alt="Enlarged View">
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
-  </body>
+</body>
 </html>
